@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // CONFIGURATION: Hardcoded credentials (Change these to your single active credentials)
     const CLIENT_ID = "1084151719721-rf3lhle6mtmdu36nilffnesuq9m0o7ao.apps.googleusercontent.com";
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzSALLEtnyvKL34zsQIlTrd4sygbD-EZynXGkv0R1MTNTtrnC7oiVxbm9UFcXt3pcpgKw/exec";
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyvXBENBOmY_OX4kK3zcj6Nq25KzV0Nclt9Yp2Bfqa_rg3vmJiotqnUTk7yHHoVtVUycg/exec";
 
     // -------------------------------------------------------------
     // Local Configuration Settings (Google Sheets URL & Client ID)
