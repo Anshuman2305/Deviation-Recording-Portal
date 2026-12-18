@@ -97,7 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB in bytes
 
     // CONFIGURATION: Hardcoded credentials (Change these to your single active credentials)
-    const CLIENT_ID = "1084151719721-rf3lhle6mtmdu36nilffnesuq9m0o7ao.apps.googleusercontent.com";
+    const CLIENT_ID = "856563583494-2as63vkvr0to4ormp2ml7tgmpqfv7ite.apps.googleusercontent.com";
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwQbBwM2MjNiaPjLr53oMh81s2J41c19o-oQGa6dtA6VvtGB1lZuTG67yW9ca0a5iDM2g/exec";
 
     // -------------------------------------------------------------
